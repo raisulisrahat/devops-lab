@@ -18,10 +18,7 @@
 </p>
 
 <p align="center">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./.github/readme/hero-dark.webp" />
-      <img src="./.github/readme/hero-light.webp" width="100%" alt="A lab in the DevOps Lab portal, with the lab list on the left, the guide in the middle and the VM terminal on the right" />
-    </picture>
+  <img src="https://up.ehsanulsiam.workers.dev/roadmap-after-dc4ecf61.png" width="100%" alt="The roadmap shows the next lab, its time and memory requirements, and four lab previews." />
 </p>
 
 Open a lab to read its guide and check how much memory it needs. Select **Start lab** to boot the virtual machine (VM), then use the browser terminal to diagnose the problem.
@@ -77,24 +74,9 @@ Open **System check** in the navigation menu and resolve any failures. On the ro
 
 The [full catalog](./docs/user/labs.md) lists the time and memory each lab needs. You can run every lab in this repository, including those marked Pro.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./.github/readme/roadmap-dark.webp" />
-      <img src="./.github/readme/roadmap-light.webp" width="100%" alt="The DevOps roadmap page, with stages joined to their topics" />
-    </picture>
-    <br />Track your progress through 31 DevOps topics or 13 Linux administration chapters.
-    </td>
-    <td width="50%" valign="top">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./.github/readme/exams-dark.webp" />
-      <img src="./.github/readme/exams-light.webp" width="100%" alt="The exams page, with cards for RHCSA, RHCE and CKA above the CKA details" />
-    </picture>
-    <br />Use the objective checklists and practice labs to prepare for RHCSA, RHCE or CKA.
-    </td>
-  </tr>
-</table>
+Track your progress through 31 DevOps topics or 13 Linux administration chapters. Use the objective checklists and practice labs to prepare for RHCSA, RHCE or CKA.
+
+[View the Compose workspace](https://up.ehsanulsiam.workers.dev/compose-after-afee16ba.png) · [View the mobile roadmap](https://up.ehsanulsiam.workers.dev/roadmap-mobile-b9130a8b.png)
 
 ## Documentation
 

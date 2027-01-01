@@ -12,4 +12,4 @@
 
 ### Product
 
-[Plan](PLAN.md) · [Lab workbench mockup](design/lab-workbench.html) · [Certifications mockup](design/certifications-and-exams.html)
+[Plan](PLAN.md) · [Learners and goals](../PRODUCT.md) · [Interface guidelines](../DESIGN.md)
